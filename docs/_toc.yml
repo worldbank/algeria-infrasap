@@ -8,6 +8,10 @@ parts:
   - caption: Analytics
     chapters:
       - file: docs/2-analytics
+      - file: notebooks/linkedin-trends/README
+        sections:
+          - file: notebooks/linkedin-trends/linkedin-labor-analysis.ipynb
+          - file: notebooks/linkedin-trends/linkedin-algeria.ipynb
   - caption: Additional Resources
     chapters:
       - file: docs/3-add-resources
